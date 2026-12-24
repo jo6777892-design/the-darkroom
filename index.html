@@ -1,148 +1,52 @@
-<!doctype html>
-<html lang="ar" dir="rtl">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#120d0b">
-    <meta name="description" content="">
-    <title>The Darkroom</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&family=Reem+Kufi+Fun:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
-    <script src="script.js" defer></script>
-  </head>
-  <body>
-    <!--
-      THESIS: A portfolio is a darkroom you enter, not a grid you browse; it refuses the centered sales hero.
-      OWN-WORLD: Near-black safelight room, warm fiber paper, perforated negatives, clips, grease-pencil red, uncoated envelope.
-      STORY: One print develops; the visitor chooses a contact-sheet frame, discovers its gallery and story, then books by WhatsApp.
-      FIRST VIEWPORT: A hanging portrait print fills the right half under a red glow; the photographer's name resolves beside it; one utility rail above, no hero buttons.
-      FORM: Experience / darkroom contact sheet and developing print. The user pinned this form; no seed was used.
-    -->
-    <a class="skip-link" href="#main" data-ui="skip"></a>
-    <header class="topbar">
-      <a class="wordmark" href="#opening" aria-label="The Darkroom">
-        <span class="wordmark-mark" aria-hidden="true"></span>
-        <span>THE DARKROOM</span>
-      </a>
-      <div class="room-controls" role="group" data-ui-aria="roomControls">
-        <button class="room-control" id="lights-toggle" type="button" aria-pressed="false" data-ui="lightsOn"></button>
-        <button class="room-control language-control" id="language-toggle" type="button" data-ui="language"></button>
-      </div>
-    </header>
-
-    <main id="main">
-      <section class="opening" id="opening" aria-labelledby="photographer-name">
-        <div class="opening-copy">
-          <span class="opening-index" aria-hidden="true" data-ui="openingIndex"></span>
-          <h1 id="photographer-name"></h1>
-          <p class="photographer-role" id="photographer-role"></p>
-        </div>
-        <figure class="opening-print">
-          <span class="hanging-line" aria-hidden="true"></span>
-          <span class="print-clip" aria-hidden="true"></span>
-          <div class="opening-art" id="opening-art"></div>
-          <figcaption data-ui="openingCaption"></figcaption>
-        </figure>
-        <a class="continue-link" href="#contact-sheet" data-ui-aria="openingContinue">
-          <span class="continue-dot" aria-hidden="true"></span>
-          <span data-ui="contactSheetTitle"></span>
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M12 4v15m0 0 6-6m-6 6-6-6" fill="none" stroke="currentColor" stroke-width="1.5"></path>
-          </svg>
-        </a>
-        <span class="safelight-label" aria-hidden="true" data-ui="safeLightLabel"></span>
-      </section>
-
-      <section class="contact-section" id="contact-sheet" aria-labelledby="contact-heading">
-        <div class="section-heading">
-          <div>
-            <p class="section-index" id="negative-strip-label" aria-hidden="true"></p>
-            <h2 id="contact-heading" data-ui="contactSheetTitle"></h2>
-          </div>
-          <p class="section-hint" data-ui="contactSheetHint"></p>
-        </div>
-        <div class="contact-sheet">
-          <div class="film-perforations" aria-hidden="true"></div>
-          <div class="contact-frames" id="contact-frames"></div>
-          <div class="film-perforations film-perforations-bottom" aria-hidden="true"></div>
-        </div>
-      </section>
-
-      <section class="gallery-section" id="gallery" aria-labelledby="gallery-heading" hidden>
-        <div class="section-heading gallery-heading">
-          <div>
-            <p class="section-index" id="prints-label" aria-hidden="true"></p>
-            <h2 id="gallery-heading" data-ui="galleryTitle" tabindex="-1"></h2>
-            <p class="gallery-category" id="gallery-category"></p>
-            <p class="gallery-description" id="gallery-description"></p>
-          </div>
-          <p class="section-hint" data-ui="galleryHint"></p>
-        </div>
-        <div class="prints-track" id="prints-track" aria-live="polite"></div>
-      </section>
-
-      <section class="booking-section" id="booking" aria-labelledby="booking-heading">
-        <div class="booking-intro">
-          <p class="section-index" aria-hidden="true" data-ui="orderEnvelope"></p>
-          <h2 id="booking-heading" data-ui="bookingTitle"></h2>
-          <p data-ui="bookingBody"></p>
-          <p class="booking-note" id="booking-note" hidden></p>
-        </div>
-        <div class="order-envelope">
-          <span class="envelope-rule" aria-hidden="true"></span>
-          <span class="envelope-stamp" aria-hidden="true">DR</span>
-          <span class="envelope-label" data-ui="orderEnvelope"></span>
-          <a class="order-action" id="booking-action" target="_blank" rel="noopener noreferrer" aria-disabled="true" tabindex="-1">
-            <span data-ui="bookingAction"></span>
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M7 17 17 7M7 7h10v10" fill="none" stroke="currentColor" stroke-width="1.5"></path>
-            </svg>
-          </a>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <span class="footer-mark" aria-hidden="true"></span>
-      <p data-ui="footerNote"></p>
-      <a href="#opening" class="back-to-top" aria-label="The Darkroom">
-        <span>THE DARKROOM</span>
-        <span aria-hidden="true">↑</span>
-      </a>
-    </footer>
-
-    <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-title">
-      <button class="lightbox-close" id="lightbox-close" type="button" data-ui-aria="close">
-        <span aria-hidden="true">×</span>
-      </button>
-      <div class="lightbox-layout">
-        <div class="lightbox-print">
-          <span class="lightbox-clip" aria-hidden="true"></span>
-          <div class="flip-card" id="flip-card">
-            <div class="flip-face flip-front">
-              <div class="lightbox-art" id="lightbox-art"></div>
-              <span class="placeholder-stamp" data-ui="placeholder"></span>
-            </div>
-            <div class="flip-face flip-back">
-              <p class="story-label" data-ui="story"></p>
-              <h2 id="lightbox-title"></h2>
-              <dl class="story-details">
-                <div><dt data-ui="place"></dt><dd id="story-place"></dd></div>
-                <div><dt data-ui="date"></dt><dd id="story-date"></dd></div>
-                <div><dt data-ui="camera"></dt><dd id="story-camera"></dd></div>
-              </dl>
-            </div>
-          </div>
-        </div>
-        <div class="lightbox-controls">
-          <p class="section-index" aria-hidden="true" data-ui="frontBack"></p>
-          <button class="flip-toggle" id="flip-toggle" type="button" aria-pressed="false" data-ui="flipToStory"></button>
-          <p class="flip-hint" data-ui="printStory"></p>
-        </div>
-      </div>
-    </dialog>
-    <p class="load-error" id="load-error" role="alert" hidden></p>
-  </body>
-</html>
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>محمود كرم | مصور فوتوغرافي</title>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f8f5ec;--card:#fffdf7;--beige:#e8dcc3;--olive:#6b7445;--lime:#cdd48a;--ink:#1d1d16}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font-family:Alexandria,Tahoma,sans-serif;color:var(--ink);line-height:1.8;background:radial-gradient(circle at 0 10%,#e8dcc3,transparent 30rem),radial-gradient(circle at 100% 35%,#dfe4b4,transparent 32rem),var(--bg);overflow-x:hidden}
+.wrap{max-width:1100px;margin:auto;padding:0 18px}
+.box{background:var(--card);border:2.5px solid var(--ink);box-shadow:5px 6px 0 var(--ink);border-radius:28px}
+a,button{font:inherit;color:inherit;text-decoration:none;cursor:pointer}
+.btn{display:inline-block;border:2.5px solid var(--ink);box-shadow:3px 4px 0 var(--ink);border-radius:99px;padding:8px 22px;font-weight:600;background:var(--card);transition:.15s}
+.btn:hover{transform:translate(2px,3px);box-shadow:1px 1px 0 var(--ink)}
+.olive{background:var(--olive);color:#fff}.lime{background:var(--lime)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;padding-top:12px}
+nav{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 12px;border-radius:99px!important}
+nav b{font-weight:800}nav .links{display:flex;gap:20px}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:44px;align-items:center;padding-top:60px;padding-bottom:40px}
+h1{font-size:clamp(2.4rem,7vw,4.8rem);line-height:1.25;font-weight:800}h2{font-size:2rem;margin:56px 0 18px}
+.hero p{margin:14px 0 26px;font-size:1.1rem;max-width:34ch}.row{display:flex;gap:12px;flex-wrap:wrap}
+.me{position:relative;padding:12px;rotate:-2deg}.me img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:18px}
+.tag{position:absolute;top:-16px;left:-8px;rotate:-8deg;background:var(--lime)}
+.grid{columns:3;column-gap:20px;margin-top:24px}
+.shot{break-inside:avoid;display:block;width:100%;padding:8px;margin-bottom:22px}
+.shot img{display:block;width:100%;border-radius:20px}.shot[hidden]{display:none}
+[aria-pressed=true]{background:var(--olive);color:#fff}
+.gear{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.gear div{padding:22px}.gear div:nth-child(2){background:var(--beige)}.gear div:nth-child(3){background:var(--lime)}
+.book{padding:30px;text-align:center}.book .row{justify-content:center;margin-top:16px}
+footer{text-align:center;padding:40px 18px calc(30px + env(safe-area-inset-bottom,0px))}
+dialog{margin:auto;border:0;background:none;max-width:94vw}dialog img{max-width:94vw;max-height:90vh;border:3px solid var(--ink);border-radius:18px}dialog::backdrop{background:#1d1d16e6}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:36px}.me{max-width:340px;margin:auto}.grid{columns:2;column-gap:12px}.shot{padding:5px;border-radius:18px}.shot img{border-radius:12px}.gear{grid-template-columns:1fr}nav .links{display:none}}
+</style></head><body>
+<header class="wrap"><nav class="box"><b data-en="Mahmoud Karam">محمود كرم</b><span class="links"><a href="#work" data-en="Work">الشغل</a><a href="#gear" data-en="Gear">المعدات</a></span><span class="row" style="flex-wrap:nowrap"><button class="btn" id="lang">EN</button><a class="btn lime" href="#book" data-en="Book">احجز</a></span></nav></header>
+<main class="wrap">
+<section class="hero"><div><h1 data-en="Photos that feel like you">صور فيها روحك</h1><p data-en="I’m Mahmoud Karam. I photograph portraits, children, occasions and street moments.">أنا محمود كرم، بصوّر البورتريه والأطفال والمناسبات ولحظات الشارع.</p><div class="row"><a class="btn olive" href="#book" data-en="Book a session">احجز جلسة</a><a class="btn" href="#work" data-en="See the work">شوف الشغل</a></div></div>
+<figure class="me box"><span class="tag btn" data-en="Hi there">أهلًا بيك</span><img src="images/mahmoud.jpg" alt="محمود كرم"></figure></section>
+<h2 id="work" data-en="Work">الشغل</h2>
+<div class="row" id="filters"><button class="btn" data-f="all" aria-pressed="true" data-en="All">الكل</button><button class="btn" data-f="kids" data-en="Children">أطفال</button><button class="btn" data-f="portrait" data-en="Portraits">بورتريه</button><button class="btn" data-f="event" data-en="Occasions">مناسبات</button></div>
+<div class="grid" id="grid"></div>
+<h2 id="gear" data-en="Gear">المعدات</h2>
+<div class="gear"><div class="box"><h3>iPhone 17 Pro Max</h3><p data-en="The camera I shoot with.">الكاميرا اللي بصوّر بيها.</p></div><div class="box"><h3 data-en="Lighting">إضاءة</h3><p data-en="For clear faces, indoors or at night.">عشان الملامح تبان واضحة جوه أو بالليل.</p></div><div class="box"><h3 data-en="Gimbal">جيمبل</h3><p data-en="For smooth, steady video.">لفيديو ثابت وناعم.</p></div></div>
+<h2 id="book" data-en="Book your session">احجز جلستك</h2>
+<div class="book box"><p data-en="Pick a session type and WhatsApp opens with your message ready.">اختار نوع الجلسة، وهيفتحلك واتساب برسالة جاهزة.</p><div class="row"><button class="btn lime" data-w="بورتريه" data-en="Portrait">بورتريه</button><button class="btn lime" data-w="أطفال" data-en="Children">أطفال</button><button class="btn lime" data-w="مناسبة" data-en="Occasion">مناسبة</button></div></div>
+</main><footer dir="ltr">WhatsApp: 01126333656</footer><dialog id="box"><img alt=""></dialog>
+<script>
+const $=s=>document.querySelectorAll(s),g=document.getElementById('grid'),d=document.getElementById('box');
+[['eyes','kids'],['birthday','event'],['news','portrait'],['palm','portrait'],['bus','kids'],['fence','kids'],['smile','kids'],['door','kids'],['bag','kids']].forEach(([n,c])=>g.insertAdjacentHTML('beforeend',`<button class="shot box" data-c="${c}"><img loading="lazy" src="images/${n}.jpg" alt="من تصوير محمود كرم"></button>`));
+g.onclick=e=>{const b=e.target.closest('.shot');if(b){d.firstChild.src=b.firstChild.src;d.showModal()}};d.onclick=()=>d.close();
+$('#filters button').forEach(b=>b.onclick=()=>{$('#filters button').forEach(x=>x.setAttribute('aria-pressed',x===b));$('.shot').forEach(s=>s.hidden=b.dataset.f!=='all'&&s.dataset.c!==b.dataset.f)});
+let en=false;const L=document.getElementById('lang');
+L.onclick=()=>{en=!en;$('[data-en]').forEach(e=>{e.dataset.ar??=e.textContent;e.textContent=en?e.dataset.en:e.dataset.ar});document.documentElement.lang=en?'en':'ar';document.documentElement.dir=en?'ltr':'rtl';L.textContent=en?'ع':'EN'};
+$('[data-w]').forEach(b=>b.onclick=()=>open('https://wa.me/201126333656?text='+encodeURIComponent(en?`Hi Mahmoud, I’d like to book a ${b.dataset.en} session`:`أهلًا محمود، عايز أحجز جلسة ${b.dataset.w}`),'_blank'));
+</script></body></html>
