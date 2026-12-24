@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#120d0b">
+    <meta name="description" content="">
+    <title>The Darkroom</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&family=Reem+Kufi+Fun:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!--
+      THESIS: A portfolio is a darkroom you enter, not a grid you browse; it refuses the centered sales hero.
+      OWN-WORLD: Near-black safelight room, warm fiber paper, perforated negatives, clips, grease-pencil red, uncoated envelope.
+      STORY: One print develops; the visitor chooses a contact-sheet frame, discovers its gallery and story, then books by WhatsApp.
+      FIRST VIEWPORT: A hanging portrait print fills the right half under a red glow; the photographer's name resolves beside it; one utility rail above, no hero buttons.
+      FORM: Experience / darkroom contact sheet and developing print. The user pinned this form; no seed was used.
+    -->
+    <a class="skip-link" href="#main" data-ui="skip"></a>
+    <header class="topbar">
+      <a class="wordmark" href="#opening" aria-label="The Darkroom">
+        <span class="wordmark-mark" aria-hidden="true"></span>
+        <span>THE DARKROOM</span>
+      </a>
+      <div class="room-controls" role="group" data-ui-aria="roomControls">
+        <button class="room-control" id="lights-toggle" type="button" aria-pressed="false" data-ui="lightsOn"></button>
+        <button class="room-control language-control" id="language-toggle" type="button" data-ui="language"></button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="opening" id="opening" aria-labelledby="photographer-name">
+        <div class="opening-copy">
+          <span class="opening-index" aria-hidden="true" data-ui="openingIndex"></span>
+          <h1 id="photographer-name"></h1>
+          <p class="photographer-role" id="photographer-role"></p>
+        </div>
+        <figure class="opening-print">
+          <span class="hanging-line" aria-hidden="true"></span>
+          <span class="print-clip" aria-hidden="true"></span>
+          <div class="opening-art" id="opening-art"></div>
+          <figcaption data-ui="openingCaption"></figcaption>
+        </figure>
+        <a class="continue-link" href="#contact-sheet" data-ui-aria="openingContinue">
+          <span class="continue-dot" aria-hidden="true"></span>
+          <span data-ui="contactSheetTitle"></span>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 4v15m0 0 6-6m-6 6-6-6" fill="none" stroke="currentColor" stroke-width="1.5"></path>
+          </svg>
+        </a>
+        <span class="safelight-label" aria-hidden="true" data-ui="safeLightLabel"></span>
+      </section>
+
+      <section class="contact-section" id="contact-sheet" aria-labelledby="contact-heading">
+        <div class="section-heading">
+          <div>
+            <p class="section-index" id="negative-strip-label" aria-hidden="true"></p>
+            <h2 id="contact-heading" data-ui="contactSheetTitle"></h2>
+          </div>
+          <p class="section-hint" data-ui="contactSheetHint"></p>
+        </div>
+        <div class="contact-sheet">
+          <div class="film-perforations" aria-hidden="true"></div>
+          <div class="contact-frames" id="contact-frames"></div>
+          <div class="film-perforations film-perforations-bottom" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <section class="gallery-section" id="gallery" aria-labelledby="gallery-heading" hidden>
+        <div class="section-heading gallery-heading">
+          <div>
+            <p class="section-index" id="prints-label" aria-hidden="true"></p>
+            <h2 id="gallery-heading" data-ui="galleryTitle" tabindex="-1"></h2>
+            <p class="gallery-category" id="gallery-category"></p>
+            <p class="gallery-description" id="gallery-description"></p>
+          </div>
+          <p class="section-hint" data-ui="galleryHint"></p>
+        </div>
+        <div class="prints-track" id="prints-track" aria-live="polite"></div>
+      </section>
+
+      <section class="booking-section" id="booking" aria-labelledby="booking-heading">
+        <div class="booking-intro">
+          <p class="section-index" aria-hidden="true" data-ui="orderEnvelope"></p>
+          <h2 id="booking-heading" data-ui="bookingTitle"></h2>
+          <p data-ui="bookingBody"></p>
+          <p class="booking-note" id="booking-note" hidden></p>
+        </div>
+        <div class="order-envelope">
+          <span class="envelope-rule" aria-hidden="true"></span>
+          <span class="envelope-stamp" aria-hidden="true">DR</span>
+          <span class="envelope-label" data-ui="orderEnvelope"></span>
+          <a class="order-action" id="booking-action" target="_blank" rel="noopener noreferrer" aria-disabled="true" tabindex="-1">
+            <span data-ui="bookingAction"></span>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M7 17 17 7M7 7h10v10" fill="none" stroke="currentColor" stroke-width="1.5"></path>
+            </svg>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span class="footer-mark" aria-hidden="true"></span>
+      <p data-ui="footerNote"></p>
+      <a href="#opening" class="back-to-top" aria-label="The Darkroom">
+        <span>THE DARKROOM</span>
+        <span aria-hidden="true">↑</span>
+      </a>
+    </footer>
+
+    <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-title">
+      <button class="lightbox-close" id="lightbox-close" type="button" data-ui-aria="close">
+        <span aria-hidden="true">×</span>
+      </button>
+      <div class="lightbox-layout">
+        <div class="lightbox-print">
+          <span class="lightbox-clip" aria-hidden="true"></span>
+          <div class="flip-card" id="flip-card">
+            <div class="flip-face flip-front">
+              <div class="lightbox-art" id="lightbox-art"></div>
+              <span class="placeholder-stamp" data-ui="placeholder"></span>
+            </div>
+            <div class="flip-face flip-back">
+              <p class="story-label" data-ui="story"></p>
+              <h2 id="lightbox-title"></h2>
+              <dl class="story-details">
+                <div><dt data-ui="place"></dt><dd id="story-place"></dd></div>
+                <div><dt data-ui="date"></dt><dd id="story-date"></dd></div>
+                <div><dt data-ui="camera"></dt><dd id="story-camera"></dd></div>
+              </dl>
+            </div>
+          </div>
+        </div>
+        <div class="lightbox-controls">
+          <p class="section-index" aria-hidden="true" data-ui="frontBack"></p>
+          <button class="flip-toggle" id="flip-toggle" type="button" aria-pressed="false" data-ui="flipToStory"></button>
+          <p class="flip-hint" data-ui="printStory"></p>
+        </div>
+      </div>
+    </dialog>
+    <p class="load-error" id="load-error" role="alert" hidden></p>
+  </body>
+</html>

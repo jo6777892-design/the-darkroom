@@ -1,8 +1,8 @@
 {
   "photographer": {
     "name": {
-      "ar": "اسم المصوّر",
-      "en": "Photographer name"
+      "ar": "محمود كرم",
+      "en": "Mahmoud Karam"
     },
     "role": {
       "ar": "مصور فوتوغرافي",
@@ -14,16 +14,32 @@
     "ar": "مرحباً، أود الاستفسار عن جلسة تصوير.",
     "en": "Hello, I would like to ask about a photography session."
   },
+  "openingImage": {
+    "image": "assets/images/wedding-placeholder.svg",
+    "alt": {
+      "ar": "صورة افتتاحية بديلة — استبدلها بصورة من أعمالك.",
+      "en": "Opening placeholder — replace it with a photograph from your work."
+    }
+  },
   "ui": {
     "ar": {
       "skip": "انتقل إلى المحتوى",
       "language": "English",
       "lightsOn": "أضئ الغرفة",
       "lightsOff": "أطفئ الغرفة",
+      "roomControls": "مفاتيح الغرفة",
+      "openingIndex": "الغرفة المظلمة / ٠١",
+      "safeLightLabel": "ضوء آمن / ٠٠:٠١",
+      "negativeStrip": "شريط نيجاتيف / {count} إطارات",
+      "printsLabel": "مطبوعات / {count}",
+      "orderEnvelope": "مظروف الطلب / ٠١",
+      "frontBack": "الوجه / الخلف",
+      "description": "معرض المصوّر — صور تظهر ببطء داخل الغرفة المظلمة.",
       "openingAlt": "صورة بديلة — استبدلها بصورة من أعمالك",
       "openingCaption": "دع الصورة تظهر على مهل",
       "contactSheetTitle": "ورقة التلامس",
       "contactSheetHint": "اختر إطاراً لتفتح المعرض",
+      "openingContinue": "انتقل إلى ورقة التلامس",
       "developed": "قيد التحميض",
       "galleryTitle": "الأعمال",
       "galleryHint": "اسحب لاستكشاف المطبوعات",
@@ -48,10 +64,19 @@
       "language": "العربية",
       "lightsOn": "Turn on the lights",
       "lightsOff": "Turn off the lights",
+      "roomControls": "Room controls",
+      "openingIndex": "DARKROOM / 01",
+      "safeLightLabel": "SAFE LIGHT / 00:01",
+      "negativeStrip": "NEGATIVE STRIP / {count} FRAMES",
+      "printsLabel": "PRINTS / {count}",
+      "orderEnvelope": "ORDER ENVELOPE / 01",
+      "frontBack": "FRONT / BACK",
+      "description": "A photographer's portfolio, revealed from inside the darkroom.",
       "openingAlt": "Placeholder image — replace it with a photograph from your work",
       "openingCaption": "Let the image emerge, slowly",
       "contactSheetTitle": "Contact sheet",
       "contactSheetHint": "Choose a frame to open its gallery",
+      "openingContinue": "Continue to the contact sheet",
       "developed": "Developing",
       "galleryTitle": "The photographs",
       "galleryHint": "Scroll to explore the prints",

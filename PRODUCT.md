@@ -34,7 +34,7 @@ The user specified the name “The Darkroom,” Arabic-first content with an Eng
 
 ## Evidence on Hand
 
-No photographer identity, contact details, client portfolio, or real image assets have been provided. All initial portfolio imagery and photo metadata must be visibly marked as placeholders.
+The photographer provided the name محمود كرم. No contact details, client portfolio, or real image assets have been provided. All initial portfolio imagery and photo metadata must be visibly marked as placeholders.
 
 ## Product Principles
 
