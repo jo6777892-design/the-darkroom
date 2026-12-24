@@ -1,0 +1,335 @@
+{
+  "photographer": {
+    "name": {
+      "ar": "اسم المصوّر",
+      "en": "Photographer name"
+    },
+    "role": {
+      "ar": "مصور فوتوغرافي",
+      "en": "Photographer"
+    },
+    "whatsappNumber": ""
+  },
+  "bookingMessage": {
+    "ar": "مرحباً، أود الاستفسار عن جلسة تصوير.",
+    "en": "Hello, I would like to ask about a photography session."
+  },
+  "ui": {
+    "ar": {
+      "skip": "انتقل إلى المحتوى",
+      "language": "English",
+      "lightsOn": "أضئ الغرفة",
+      "lightsOff": "أطفئ الغرفة",
+      "openingAlt": "صورة بديلة — استبدلها بصورة من أعمالك",
+      "openingCaption": "دع الصورة تظهر على مهل",
+      "contactSheetTitle": "ورقة التلامس",
+      "contactSheetHint": "اختر إطاراً لتفتح المعرض",
+      "developed": "قيد التحميض",
+      "galleryTitle": "الأعمال",
+      "galleryHint": "اسحب لاستكشاف المطبوعات",
+      "printStory": "اقلب الصورة لتقرأ قصتها",
+      "flipToStory": "اقلب إلى القصة",
+      "flipToPhoto": "اقلب إلى الصورة",
+      "close": "أغلق الصورة",
+      "bookingTitle": "طلب تحميض",
+      "bookingBody": "لكل صورة حكاية. أخبرني ما الذي ترغب أن نحتفظ به.",
+      "bookingAction": "ابدأ محادثة واتساب",
+      "bookingMissing": "أضف رقم واتساب دولياً داخل data.json لتفعيل الحجز.",
+      "footerNote": "تُترك الغرفة مظلمة حتى تناديها صورتك.",
+      "placeholder": "صورة بديلة — استبدلها بصورة حقيقية",
+      "story": "القصة",
+      "place": "المكان",
+      "date": "التاريخ",
+      "camera": "الكاميرا والإعدادات",
+      "loadingError": "تعذّر تحميل data.json. تأكد من تشغيل الموقع عبر خادم محلي أو GitHub Pages."
+    },
+    "en": {
+      "skip": "Skip to content",
+      "language": "العربية",
+      "lightsOn": "Turn on the lights",
+      "lightsOff": "Turn off the lights",
+      "openingAlt": "Placeholder image — replace it with a photograph from your work",
+      "openingCaption": "Let the image emerge, slowly",
+      "contactSheetTitle": "Contact sheet",
+      "contactSheetHint": "Choose a frame to open its gallery",
+      "developed": "Developing",
+      "galleryTitle": "The photographs",
+      "galleryHint": "Scroll to explore the prints",
+      "printStory": "Turn the print to read its story",
+      "flipToStory": "Turn to the story",
+      "flipToPhoto": "Turn to the photograph",
+      "close": "Close photograph",
+      "bookingTitle": "Lab order",
+      "bookingBody": "Every photograph keeps a story. Tell me what you would like to hold on to.",
+      "bookingAction": "Start a WhatsApp conversation",
+      "bookingMissing": "Add an international WhatsApp number in data.json to enable booking.",
+      "footerNote": "The room stays dark until your photograph calls for light.",
+      "placeholder": "Placeholder image — replace with your photograph",
+      "story": "The story",
+      "place": "Place",
+      "date": "Date",
+      "camera": "Camera & settings",
+      "loadingError": "Could not load data.json. Serve the site locally or through GitHub Pages."
+    }
+  },
+  "categories": [
+    {
+      "id": "weddings",
+      "title": {
+        "ar": "أعراس",
+        "en": "Weddings"
+      },
+      "description": {
+        "ar": "لحظات تستحق أن تبقى.",
+        "en": "Moments worth keeping."
+      },
+      "image": "assets/images/wedding-placeholder.svg",
+      "photos": [
+        {
+          "id": "wedding-01",
+          "title": {
+            "ar": "صورة بديلة ١",
+            "en": "Placeholder 01"
+          },
+          "alt": {
+            "ar": "صورة أعراس بديلة — استبدلها بصورة حقيقية.",
+            "en": "Wedding placeholder — replace with a real photograph."
+          },
+          "image": "assets/images/wedding-placeholder.svg",
+          "place": {
+            "ar": "أضف المكان",
+            "en": "Add place"
+          },
+          "date": {
+            "ar": "أضف التاريخ",
+            "en": "Add date"
+          },
+          "camera": {
+            "ar": "أضف إعدادات الكاميرا",
+            "en": "Add camera settings"
+          }
+        },
+        {
+          "id": "wedding-02",
+          "title": {
+            "ar": "صورة بديلة ٢",
+            "en": "Placeholder 02"
+          },
+          "alt": {
+            "ar": "صورة أعراس بديلة — استبدلها بصورة حقيقية.",
+            "en": "Wedding placeholder — replace with a real photograph."
+          },
+          "image": "assets/images/wedding-placeholder.svg",
+          "place": {
+            "ar": "أضف المكان",
+            "en": "Add place"
+          },
+          "date": {
+            "ar": "أضف التاريخ",
+            "en": "Add date"
+          },
+          "camera": {
+            "ar": "أضف إعدادات الكاميرا",
+            "en": "Add camera settings"
+          }
+        },
+        {
+          "id": "wedding-03",
+          "title": {
+            "ar": "صورة بديلة ٣",
+            "en": "Placeholder 03"
+          },
+          "alt": {
+            "ar": "صورة أعراس بديلة — استبدلها بصورة حقيقية.",
+            "en": "Wedding placeholder — replace with a real photograph."
+          },
+          "image": "assets/images/wedding-placeholder.svg",
+          "place": {
+            "ar": "أضف المكان",
+            "en": "Add place"
+          },
+          "date": {
+            "ar": "أضف التاريخ",
+            "en": "Add date"
+          },
+          "camera": {
+            "ar": "أضف إعدادات الكاميرا",
+            "en": "Add camera settings"
+          }
+        }
+      ]
+    },
+    {
+      "id": "portraits",
+      "title": {
+        "ar": "بورتريه",
+        "en": "Portraits"
+      },
+      "description": {
+        "ar": "ملامح لا تحتاج إلى شرح.",
+        "en": "A face needs no explanation."
+      },
+      "image": "assets/images/portrait-placeholder.svg",
+      "photos": [
+        {
+          "id": "portrait-01",
+          "title": {
+            "ar": "صورة بديلة ١",
+            "en": "Placeholder 01"
+          },
+          "alt": {
+            "ar": "صورة بورتريه بديلة — استبدلها بصورة حقيقية.",
+            "en": "Portrait placeholder — replace with a real photograph."
+          },
+          "image": "assets/images/portrait-placeholder.svg",
+          "place": {
+            "ar": "أضف المكان",
+            "en": "Add place"
+          },
+          "date": {
+            "ar": "أضف التاريخ",
+            "en": "Add date"
+          },
+          "camera": {
+            "ar": "أضف إعدادات الكاميرا",
+            "en": "Add camera settings"
+          }
+        },
+        {
+          "id": "portrait-02",
+          "title": {
+            "ar": "صورة بديلة ٢",
+            "en": "Placeholder 02"
+          },
+          "alt": {
+            "ar": "صورة بورتريه بديلة — استبدلها بصورة حقيقية.",
+            "en": "Portrait placeholder — replace with a real photograph."
+          },
+          "image": "assets/images/portrait-placeholder.svg",
+          "place": {
+            "ar": "أضف المكان",
+            "en": "Add place"
+          },
+          "date": {
+            "ar": "أضف التاريخ",
+            "en": "Add date"
+          },
+          "camera": {
+            "ar": "أضف إعدادات الكاميرا",
+            "en": "Add camera settings"
+          }
+        },
+        {
+          "id": "portrait-03",
+          "title": {
+            "ar": "صورة بديلة ٣",
+            "en": "Placeholder 03"
+          },
+          "alt": {
+            "ar": "صورة بورتريه بديلة — استبدلها بصورة حقيقية.",
+            "en": "Portrait placeholder — replace with a real photograph."
+          },
+          "image": "assets/images/portrait-placeholder.svg",
+          "place": {
+            "ar": "أضف المكان",
+            "en": "Add place"
+          },
+          "date": {
+            "ar": "أضف التاريخ",
+            "en": "Add date"
+          },
+          "camera": {
+            "ar": "أضف إعدادات الكاميرا",
+            "en": "Add camera settings"
+          }
+        }
+      ]
+    },
+    {
+      "id": "products",
+      "title": {
+        "ar": "منتجات",
+        "en": "Products"
+      },
+      "description": {
+        "ar": "تفاصيل تلمع في صمت.",
+        "en": "Details with a quiet shine."
+      },
+      "image": "assets/images/product-placeholder.svg",
+      "photos": [
+        {
+          "id": "product-01",
+          "title": {
+            "ar": "صورة بديلة ١",
+            "en": "Placeholder 01"
+          },
+          "alt": {
+            "ar": "صورة منتج بديلة — استبدلها بصورة حقيقية.",
+            "en": "Product placeholder — replace with a real photograph."
+          },
+          "image": "assets/images/product-placeholder.svg",
+          "place": {
+            "ar": "أضف المكان",
+            "en": "Add place"
+          },
+          "date": {
+            "ar": "أضف التاريخ",
+            "en": "Add date"
+          },
+          "camera": {
+            "ar": "أضف إعدادات الكاميرا",
+            "en": "Add camera settings"
+          }
+        },
+        {
+          "id": "product-02",
+          "title": {
+            "ar": "صورة بديلة ٢",
+            "en": "Placeholder 02"
+          },
+          "alt": {
+            "ar": "صورة منتج بديلة — استبدلها بصورة حقيقية.",
+            "en": "Product placeholder — replace with a real photograph."
+          },
+          "image": "assets/images/product-placeholder.svg",
+          "place": {
+            "ar": "أضف المكان",
+            "en": "Add place"
+          },
+          "date": {
+            "ar": "أضف التاريخ",
+            "en": "Add date"
+          },
+          "camera": {
+            "ar": "أضف إعدادات الكاميرا",
+            "en": "Add camera settings"
+          }
+        },
+        {
+          "id": "product-03",
+          "title": {
+            "ar": "صورة بديلة ٣",
+            "en": "Placeholder 03"
+          },
+          "alt": {
+            "ar": "صورة منتج بديلة — استبدلها بصورة حقيقية.",
+            "en": "Product placeholder — replace with a real photograph."
+          },
+          "image": "assets/images/product-placeholder.svg",
+          "place": {
+            "ar": "أضف المكان",
+            "en": "Add place"
+          },
+          "date": {
+            "ar": "أضف التاريخ",
+            "en": "Add date"
+          },
+          "camera": {
+            "ar": "أضف إعدادات الكاميرا",
+            "en": "Add camera settings"
+          }
+        }
+      ]
+    }
+  ]
+}
