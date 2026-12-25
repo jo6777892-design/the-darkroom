@@ -244,15 +244,7 @@ function renderWorkView() {
             <a class="text-link" href="#about">${escapeHtml(dict.introCta)} ↗</a>
           </div>
         </div>
-        <a href="#about" class="portrait-tilt" aria-label="${escapeHtml(dict.aboutTitle)}">
-          <img
-            src="${MAHMOUD_PORTRAIT.thumb}"
-            width="${MAHMOUD_PORTRAIT.w}"
-            height="${MAHMOUD_PORTRAIT.h}"
-            alt="${escapeHtml(MAHMOUD_PORTRAIT.alt[lang])}"
-            loading="lazy"
-          />
-        </a>
+        ${renderReel(lang)}
       </div>
     </section>
 
@@ -611,15 +603,7 @@ function renderAboutView() {
   return `
     <div class="container">
       <section class="about-grid">
-        <div class="about-photo">
-          <img
-            src="${MAHMOUD_PORTRAIT.full}"
-            width="${MAHMOUD_PORTRAIT.w}"
-            height="${MAHMOUD_PORTRAIT.h}"
-            alt="${escapeHtml(MAHMOUD_PORTRAIT.alt[lang])}"
-            fetchpriority="high"
-          />
-        </div>
+        ${renderReel(lang)}
         <div>
           <span class="kicker">${escapeHtml(dict.introKicker)}</span>
           <h1 class="page-title">${escapeHtml(dict.aboutTitle)}</h1>
